@@ -21,6 +21,17 @@
       "productName": "LiteLaunch Cursor Switcher",
       "description": "仅显示后装方案，快速切换与恢复上一套",
       "sha256": "3D50BED51228C903D262A97B476473D7DE208A487E63D79422F237F493BCBD2D"
+    },
+    {
+      "id": "privacy-curtain",
+      "name": "你看你马",
+      "version": "1.0.7",
+      "minHostVersion": "1.1.1",
+      "releaseTag": "privacy-curtain-v1.0.7",
+      "asset": "LiteLaunch-Plugin-PrivacyCurtain-1.0.7-x64.exe",
+      "productName": "LiteLaunch Privacy Curtain",
+      "description": "单击开启多屏隐私幕布，右键设置解锁密码",
+      "sha256": "6704C748632D8CB7A3214774E68375B9B214582B78F3B882FE4CEFE750AAEE88"
     }
   ],
   "schemaVersion": 1

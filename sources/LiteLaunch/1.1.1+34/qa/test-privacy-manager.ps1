@@ -1,0 +1,27 @@
+param([Parameter(Mandatory)][string]$PluginExe)
+$ErrorActionPreference='Stop'
+$source=Split-Path $PSScriptRoot -Parent
+. (Join-Path $source 'plugins\manager.ps1') -LibraryOnly -HostVersion '1.1.1'
+$PluginRoot=Join-Path ([IO.Path]::GetTempPath()) ('LiteLaunchPrivacyManagerQA-'+[Guid]::NewGuid().ToString('N'))
+$catalog=Read-PluginCatalog (Get-Content -LiteralPath (Join-Path $source 'plugins\catalog.json') -Raw -Encoding UTF8 | ConvertFrom-Json)
+$curtain=$catalog.plugins | Where-Object id -ceq 'privacy-curtain'
+Install-PluginBinary $PluginExe $curtain
+$installed=Get-InstalledPlugin $curtain
+if($installed.Record.version -ne '1.0.7' -or !$installed.Path.StartsWith($PluginRoot+'\')){
+    throw '隐私幕布安装身份错误。'
+}
+if(Should-LaunchAfterInstall $curtain){throw '安装或更新不能开启幕布。'}
+foreach($ordinary in ($catalog.plugins | Where-Object id -cne 'privacy-curtain')){
+    if(!(Should-LaunchAfterInstall $ordinary)){throw '原插件安装行为改变。'}
+}
+function Start-Process {
+    param($FilePath,$ArgumentList,$WorkingDirectory,$WindowStyle,[switch]$PassThru)
+    [pscustomobject]@{ Id=1; Path=$FilePath; Arguments=$ArgumentList }
+}
+$activation=Launch-InstalledPlugin $curtain
+$settings=Launch-InstalledPlugin $curtain 'privacy-settings'
+if($activation.Arguments -cne '--lock' -or $settings.Arguments -cne '--settings' -or
+   $activation.Path -ine $installed.Path -or $settings.Path -ine $installed.Path){
+    throw '隐私幕布启动和设置入口未正确区分。'
+}
+'PASS verified managed installation, no activation on update, left-click --lock, settings --settings'
