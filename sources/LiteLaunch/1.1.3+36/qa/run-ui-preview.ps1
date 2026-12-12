@@ -23,7 +23,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Panel preview link failed' }
 $shots = Join-Path $buildDirectory 'shots'
 New-Item -ItemType Directory -Path $shots -Force | Out-Null
 if($PluginRow){
-    $logo=Join-Path $liteLaunchRepository 'sources\LiteLaunchPrivacyCurtain\1.0.8+8\assets\icon.png'
+    $logo=Join-Path $liteLaunchRepository 'sources\LiteLaunchPrivacyCurtain\1.0.9+9\assets\icon.png'
     & $fixtureExe $shots --plugin-row $logo
 }else{ & $fixtureExe $shots --dialogs }
 if ($LASTEXITCODE -ne 0) { throw 'Panel preview rendering failed' }

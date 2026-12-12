@@ -25,13 +25,13 @@
     {
       "id": "privacy-curtain",
       "name": "你看你马",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "minHostVersion": "1.1.3",
-      "releaseTag": "privacy-curtain-v1.0.8",
-      "asset": "LiteLaunch-Plugin-PrivacyCurtain-1.0.8-x64.exe",
+      "releaseTag": "privacy-curtain-v1.0.9",
+      "asset": "LiteLaunch-Plugin-PrivacyCurtain-1.0.9-x64.exe",
       "productName": "LiteLaunch Privacy Curtain",
       "description": "单击开启多屏隐私幕布，右键设置解锁密码",
-      "sha256": "EBB33D7642A99F3F159AF2225DEFC632801357AC3D3EDFBD84B39D5F9187F843"
+      "sha256": "9667AA8A6E38BCC2139CC812013CE99B863A36D6DDB0828446628671F270C67B"
     }
   ],
   "schemaVersion": 1

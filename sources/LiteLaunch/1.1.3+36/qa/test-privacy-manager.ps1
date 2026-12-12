@@ -9,7 +9,7 @@ $catalog=Read-PluginCatalog (Get-Content -LiteralPath (Join-Path $source 'plugin
 $curtain=$catalog.plugins | Where-Object id -ceq 'privacy-curtain'
 Install-PluginBinary $PluginExe $curtain
 $installed=Get-InstalledPlugin $curtain
-if($installed.Record.version -ne '1.0.8' -or !$installed.Path.StartsWith($destination+'\')){
+if($installed.Record.version -ne '1.0.9' -or !$installed.Path.StartsWith($destination+'\')){
     throw '隐私幕布安装身份错误。'
 }
 if(Should-LaunchAfterInstall $curtain){throw '安装或更新不能开启幕布。'}

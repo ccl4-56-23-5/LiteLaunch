@@ -1,12 +1,14 @@
 ﻿# LiteLaunch1.1.3+36
 
+幕布全黑时请求Windows隐藏系统光标，唤醒或退出时恢复。显示器保持开启，液晶面板可能仍有背光。幕布排除在截图之外，Codex Computer Use可继续读取和操作底层窗口。
+
 「你看你马」的插件程序和安装登记放在LiteLaunch.exe同目录下的Plugins/privacy-curtain中。密码记录沿用原Windows用户目录。幕布从最近一次实体操作开始逐渐变暗，前慢后快，60秒全黑。亮度低于20%时，第一次操作只恢复满亮，长按唤醒键须松开再按。鼠标始终被幕布屏蔽，键盘随后可正常输入密码。
 
 LiteLaunch1.1.3+36加入「你看你马」隐私幕布插件。把插件放入插件槽后，左键开启幕布，右键选择「插件设置」、更新或管理插件槽。初次使用会沿用同一Windows用户的旧Codex密码；首次安装且没有旧记录时，按窗口提示设定密码。
 
-在插件管理中独立安装或更新「你看你马」1.0.8+8。安装完成后从插件槽启动。用实体键盘输入密码，再按Enter解锁。
+在插件管理中独立安装或更新「你看你马」1.0.9+9。安装完成后从插件槽启动。用实体键盘输入密码，再按Enter解锁。
 
-[主程序安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.3) · [隐私幕布插件](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/privacy-curtain-v1.0.8) · [插件源码](sources/LiteLaunchPrivacyCurtain/1.0.8%2B8)
+[主程序安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.3) · [隐私幕布插件](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/privacy-curtain-v1.0.9) · [插件源码](sources/LiteLaunchPrivacyCurtain/1.0.9%2B9)
 
 ## 1.1.0的基础功能
 

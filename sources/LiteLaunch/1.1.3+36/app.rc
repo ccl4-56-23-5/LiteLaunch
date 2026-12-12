@@ -11,8 +11,8 @@
 109 RCDATA "icons\\plugin-add.svg"
 110 RCDATA "plugins\\renamer.ico"
 111 RCDATA "plugins\\cursor.ico"
-112 RCDATA "..\\..\\LiteLaunchPrivacyCurtain\\1.0.8+8\\assets\\icon.ico"
-113 RCDATA "..\\..\\LiteLaunchPrivacyCurtain\\1.0.8+8\\assets\\icon.png"
+112 RCDATA "..\\..\\LiteLaunchPrivacyCurtain\\1.0.9+9\\assets\\icon.ico"
+113 RCDATA "..\\..\\LiteLaunchPrivacyCurtain\\1.0.9+9\\assets\\icon.png"
 
 1 VERSIONINFO
 FILEVERSION 1,1,3,0
