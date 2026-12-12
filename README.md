@@ -1,18 +1,18 @@
-﻿# LiteLaunch1.1.2+35
+﻿# LiteLaunch1.1.3+36
 
-1.1.2+35统一插件栏底板、边框及交互反馈，原马头图案放在同规格的圆角徽标中。 面板小字号沿用实字重，并在最终像素位置应用灰度抗锯齿。
+「你看你马」的插件程序和安装登记放在LiteLaunch.exe同目录下的Plugins/privacy-curtain中。密码记录沿用原Windows用户目录。幕布从最近一次实体操作开始逐渐变暗，前慢后快，60秒全黑。亮度低于20%时，第一次操作只恢复满亮，长按唤醒键须松开再按。鼠标始终被幕布屏蔽，键盘随后可正常输入密码。
 
-LiteLaunch1.1.2+35加入「你看你马」隐私幕布插件。把插件放入插件槽后，左键开启幕布，右键选择「插件设置」、更新或管理插件槽。初次使用会沿用同一Windows用户的旧Codex密码；首次安装且没有旧记录时，按窗口提示设定密码。
+LiteLaunch1.1.3+36加入「你看你马」隐私幕布插件。把插件放入插件槽后，左键开启幕布，右键选择「插件设置」、更新或管理插件槽。初次使用会沿用同一Windows用户的旧Codex密码；首次安装且没有旧记录时，按窗口提示设定密码。
 
-在插件管理中独立安装或更新「你看你马」1.0.7+7。安装完成后从插件槽启动。用实体键盘输入密码，再按Enter解锁。
+在插件管理中独立安装或更新「你看你马」1.0.8+8。安装完成后从插件槽启动。用实体键盘输入密码，再按Enter解锁。
 
-[主程序安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.2) · [隐私幕布插件](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/privacy-curtain-v1.0.7) · [插件源码](sources/LiteLaunchPrivacyCurtain/1.0.7%2B7)
+[主程序安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.3) · [隐私幕布插件](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/privacy-curtain-v1.0.8) · [插件源码](sources/LiteLaunchPrivacyCurtain/1.0.8%2B8)
 
 ## 1.1.0的基础功能
 
 | 组件 | 源码 | 下载 |
 | --- | --- | --- |
-| LiteLaunch 启动面板 | [本体 1.1.0](sources/LiteLaunch/1.1.2+35/) | [当前Windows安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.2) |
+| LiteLaunch 启动面板 | [本体 1.1.0](sources/LiteLaunch/1.1.3+36/) | [当前Windows安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.3) |
 | EVER 批量重命名 | [插件 1.0.6](sources/LiteLaunchBatchRenamer/1.0.6/) | [独立插件包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/batch-renamer-v1.0.6) |
 
 [分发目录](distribution/)提供在线目录和离线分发所用的内容。
@@ -27,8 +27,8 @@ LiteLaunch1.1.2+35加入「你看你马」隐私幕布插件。把插件放入�
 
 自动验证、本机安装核验和用户人工验收分别记录。本版新增小字体字重的用户人工验收尚未进行；已运行检查及实际结果以本版交付目录内验证记录为准，不沿用旧版本检查数冒充本版结果。
 
-构建与维护入口为 `sources/LiteLaunch/1.1.2+35`。Windows 上使用 PowerShell 7、Zig 和 Inno Setup 6，根目录执行 `./build.ps1 -ReusePluginPackages`。先将本体 `plugins/catalog.json` 所列原始插件资产放入解析后的 `output/LiteLaunch/1.1.2+35`；构建会验证 SHA-256、产品名和版本。
+构建与维护入口为 `sources/LiteLaunch/1.1.3+36`。Windows 上使用 PowerShell 7、Zig 和 Inno Setup 6，根目录执行 `./build.ps1 -ReusePluginPackages`。先将本体 `plugins/catalog.json` 所列原始插件资产放入解析后的 `output/LiteLaunch/1.1.3+36`；构建会验证 SHA-256、产品名和版本。
 
-`build-paths.ps1` 自动识别工作区的 `source/LiteLaunch/1.1.2+35` 布局；缓存写入工作区 `.cache/LiteLaunch/1.1.2+35`，正式产物写入 `output/LiteLaunch/1.1.2+35`。独立克隆仓库默认使用仓库内同名目录。可用 `LITELAUNCH_WORKSPACE`、`LITELAUNCH_COMPILER` 和 `LITELAUNCH_INNO_COMPILER` 覆盖环境配置。
+`build-paths.ps1` 自动识别工作区的 `source/LiteLaunch/1.1.3+36` 布局；缓存写入工作区 `.cache/LiteLaunch/1.1.3+36`，正式产物写入 `output/LiteLaunch/1.1.3+36`。独立克隆仓库默认使用仓库内同名目录。可用 `LITELAUNCH_WORKSPACE`、`LITELAUNCH_COMPILER` 和 `LITELAUNCH_INNO_COMPILER` 覆盖环境配置。
 
 主要验证入口为 `qa/run-scale.ps1`、`qa/run-regression.ps1`、`qa/run-plugin-context.ps1`、`qa/run-installer-shutdown.ps1` 和 `qa/verify-update-package.ps1`。安装器保留稳定 AppId 与现有安装目录识别方式；覆盖前正常退出，保留用户配置、插件和启动选项。
