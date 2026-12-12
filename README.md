@@ -6,14 +6,14 @@ LiteLaunch1.1.3+36加入「你看你马」隐私幕布插件。把插件放入�
 
 在插件管理中独立安装或更新「你看你马」1.0.8+8。安装完成后从插件槽启动。用实体键盘输入密码，再按Enter解锁。
 
-[主程序安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.3) · [隐私幕布插件](https://github.com/ccl4-56-23-5/LiteLaunch/releases/download/v1.1.3/LiteLaunch-Plugin-PrivacyCurtain-1.0.8-x64.exe) · [插件源码](sources/LiteLaunchPrivacyCurtain/1.0.8%2B8)
+[主程序安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.3) · [隐私幕布插件](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/privacy-curtain-v1.0.8) · [插件源码](sources/LiteLaunchPrivacyCurtain/1.0.8%2B8)
 
 ## 1.1.0的基础功能
 
 | 组件 | 源码 | 下载 |
 | --- | --- | --- |
 | LiteLaunch 启动面板 | [本体 1.1.0](sources/LiteLaunch/1.1.3+36/) | [当前Windows安装包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/v1.1.3) |
-| EVER 批量重命名 | [插件 1.0.6](sources/LiteLaunchBatchRenamer/1.0.6/) | [独立插件包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/download/v1.1.3/LiteLaunch-Plugin-BatchRenamer-1.0.6-x64.exe) |
+| EVER 批量重命名 | [插件 1.0.6](sources/LiteLaunchBatchRenamer/1.0.6/) | [独立插件包](https://github.com/ccl4-56-23-5/LiteLaunch/releases/tag/batch-renamer-v1.0.6) |
 
 [分发目录](distribution/)提供在线目录和离线分发所用的内容。
 
